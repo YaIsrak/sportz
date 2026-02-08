@@ -1,0 +1,29 @@
+{
+	"name": "websocket",
+	"version": "1.0.0",
+	"main": "index.js",
+	"scripts": {
+		"dev": "node --watch src/index.js",
+		"start": "node src/index.js",
+		"db:generate": "drizzle-kit generate",
+		"db:migrate": "drizzle-kit migrate",
+		"demo": "node src/crud-demo.js"
+	},
+	"keywords": [],
+	"author": "",
+	"type": "module",
+	"license": "ISC",
+	"description": "",
+	"dependencies": {
+		"@neondatabase/serverless": "^1.0.2",
+		"dotenv": "^17.2.4",
+		"drizzle-orm": "^0.45.1",
+		"express": "^5.2.1"
+	},
+	"devDependencies": {
+		"@types/express": "^5.0.6",
+		"drizzle-kit": "^0.31.8",
+		"tsx": "^4.21.0",
+		"typescript": "^5.9.3"
+	}
+}
